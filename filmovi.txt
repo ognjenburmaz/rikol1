@@ -1,0 +1,8 @@
+1/Inception/Sci-Fi_Akcija/02:28/Leonardo DiCaprio_Cillian Murphy/2010/ODGLEDANO/10/Engleski
+2/The Shawshank Redemption/Drama/02:22/Tim Robbins_Morgan Freeman/1994/ODGLEDANO/9/Engleski
+3/Parasite/Triler_Drama/02:12/Kang-ho Song/2019/PLANIRANO/None/Korejski
+4/Interstellar/Sci-Fi_Avantura/02:49/Matthew McConaughey/2014/ZAPOČETO/None/Engleski
+5/The Godfather/Krimi_Drama/02:55/Marlon Brando/1972/ODUSTAJANJE/7/Engleski_Italijanski
+6/Spider-Man: No Way Home/Akcija_Avantura/02:28/Tom Holland_Zendaya/2021/ODGLEDANO/8/Engleski
+7/La La Land/Mjuzikl_Romansa/02:08/Ryan Gosling_Emma Stone/2016/PLANIRANO/None/Engleski
+8/Kradljivci bogova/Triler/01:45/Goran Višnjić/2023/ZAPOČETO/None/Srpski
